@@ -605,6 +605,15 @@ b {
   min-width: 0;
 }
 
+.footer-service {
+  margin: 0 0 0.2rem;
+}
+
+.footer-area {
+  margin: 0 0 0.85rem;
+  font-weight: 600;
+}
+
 .footer-line {
   margin: 0 0 0.75rem;
 }
