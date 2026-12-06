@@ -1,0 +1,7 @@
+# Temporary: keep the site out of search indexes until the Texas Department
+# of Agriculture structural pest control business license is issued.
+# Then replace the rule below with: Allow: /
+# See README.md.
+
+User-agent: *
+Disallow: /
